@@ -57,7 +57,7 @@ if %errorlevel% neq 0 (
 echo.
 echo ========================================
 echo   部署完成！
-echo   访问地址: https://Kelly0905.github.io
+echo   访问地址: https://nuos07.github.io
 echo   （等待 1-5 分钟后生效）
 echo ========================================
 pause
